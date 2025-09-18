@@ -1,0 +1,27 @@
+{
+    "display_information": {
+        "name": "Export"
+    },
+    "oauth_config": {
+        "scopes": {
+            "user": [
+                "channels:history",
+                "files:read",
+                "groups:history",
+                "groups:write",
+                "im:history",
+                "im:read",
+                "links:read",
+                "mpim:history",
+                "reactions:read",
+                "users:read",
+                "mpim:read"
+            ]
+        }
+    },
+    "settings": {
+        "org_deploy_enabled": false,
+        "socket_mode_enabled": false,
+        "token_rotation_enabled": false
+    }
+}
